@@ -1,12 +1,12 @@
 # Frontier AI HR heads and recruiters (private)
 
-860 people whose LinkedIn profile lists a current HR, people or recruiting role at a frontier foundation-model lab. Built 2026-12-01. Files: hr_recruiters_part01..09.csv (100 rows each, last 60). Sorted: frontier_core Bay Area first, then frontier_core elsewhere, then big_tech_adjacent.
+871 people whose LinkedIn profile lists a current HR, people or recruiting role at a frontier foundation-model lab (1 row, id 268, moved to Google and kept as left_frontier). Built 2026-12-01, delta update 2026-12-02 (part10). Files: hr_recruiters_part01..10.csv (100 rows each, part09 60, part10 11).
 
 ## Counts
-- frontier_core: 721 (Bay Area 240, elsewhere 481). Companies: OpenAI 275, Anthropic 165, Google DeepMind 60, Mistral AI 48, Cohere 41, xAI/SpaceX AI 40, Reflection AI 24, Thinking Machines Lab 7, plus 61 Meta rows whose title or headline names AI, research or FAIR.
+- frontier_core: 731 (Bay Area 246, elsewhere 485). Companies: OpenAI 279, Anthropic 165, Google DeepMind 61, Mistral AI 50, Cohere 42, xAI/SpaceX AI 42, Reflection AI 24, Thinking Machines Lab 7, plus 61 Meta rows whose title or headline names AI, research or FAIR.
 - big_tech_adjacent: 139 (Meta company-wide recruiters, 48 Bay Area). Not frontier-lab-specific. Filter them out if you want the strict set.
-- LinkedIn: 860 of 860 are profile pages found by search where name, title and current employer were read from the profile. No guessed URLs. 17 or so profiles show only a partial name (flagged in name_note).
-- Email: 0 printed-and-verified. 275 inferred_low (OpenAI first@openai.com, matches about 23% of sampled contacts), 164 inferred_medium (Anthropic first@anthropic.com, about 60%), 421 blank (no reliable public pattern, not guessed). Treat inferred as a guess to test, not a confirmed address.
+- LinkedIn: 871 of 871 are profile pages found by search where name, title and current employer were read from the profile. No guessed URLs. 17 or so profiles show only a partial name (flagged in name_note).
+- Email: 0 printed-and-verified. 279 inferred_low (OpenAI first@openai.com, matches about 23% of sampled contacts), 164 inferred_medium (Anthropic first@anthropic.com, about 60%), 428 blank (no reliable public pattern, not guessed). Treat inferred as a guess to test, not a confirmed address.
 - Phone: blank everywhere. Recruiters do not publish phones, and aggregator phone data was not scraped.
 
 ## Limits
