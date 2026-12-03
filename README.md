@@ -1,11 +1,11 @@
 # Frontier AI HR heads and recruiters (private)
 
-868 people whose LinkedIn profile lists a current HR, people or recruiting role at a frontier foundation-model lab (1 row, id 268, moved to Google and kept as left_frontier). Built 2026-12-01, delta update 2026-12-02 (part10). Files: hr_recruiters_part01..10.csv (100 rows each, part09 60, part10 8). Three duplicate profiles of the same people were merged out on 2026-12-02 (ids 865, 867, 871 are unused).
+874 people whose LinkedIn profile lists a current HR, people or recruiting role at a frontier foundation-model lab (1 row, id 268, moved to Google and kept as left_frontier). Built 2026-12-01, delta updates 2026-12-02 and 2026-12-03 (part10). Files: hr_recruiters_part01..10.csv (100 rows each, part09 60, part10 14). Three duplicate profiles of the same people were merged out on 2026-12-02 (ids 865, 867, 871 are unused).
 
 ## Counts
-- frontier_core: 728 (Bay Area 244, elsewhere 484). Companies: OpenAI 278, Anthropic 164, Google DeepMind 60, Mistral AI 50, Cohere 42, xAI/SpaceX AI 42, Reflection AI 24, Thinking Machines Lab 7, plus 61 Meta rows whose title or headline names AI, research or FAIR.
+- frontier_core: 734 (Bay Area 247, elsewhere 487). Companies: OpenAI 281, Anthropic 166, Google DeepMind 60, Mistral AI 50, Cohere 42, xAI/SpaceX AI 43, Reflection AI 24, Thinking Machines Lab 7, plus 61 Meta rows whose title or headline names AI, research or FAIR.
 - big_tech_adjacent: 139 (Meta company-wide recruiters, 48 Bay Area). Not frontier-lab-specific. Filter them out if you want the strict set.
-- LinkedIn: 868 of 868 are profile pages found by search where name, title and current employer were read from the profile. No guessed URLs. 17 or so profiles show only a partial name (flagged in name_note).
+- LinkedIn: 874 of 874 are profile pages found by search where name, title and current employer were read from the profile. No guessed URLs. 17 or so profiles show only a partial name (flagged in name_note).
 - Email: none. 0 verified. Pattern-guess addresses (first@openai.com, first@anthropic.com) were removed 2026-12-02 because they could not be verified individually and collided across people. Recruiters do not print addresses; a verified one needs a reveal tool or a reply from the person.
 - Phone: blank everywhere. Recruiters do not publish phones, and aggregator phone data was not scraped.
 
