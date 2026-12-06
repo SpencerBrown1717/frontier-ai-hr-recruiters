@@ -41,3 +41,7 @@
 - Same bar as the other rings: LinkedIn profile read for name, title, current employer and headline employer. Large general employers (AMD, Arm, Micron, Adobe, ServiceNow, Workday, Rivian, Canva and similar) are kept only where the title or headline names AI or ML. Emails and phones blank (none guessed); the email passes above have not been run on these rows yet.
 - Second batch of ai_ring4 (2026-12-06): 238 rows in parts 40-42 (ids 3669-3906): Cresta 33, Snorkel AI 33, Abnormal Security 23, Uniphore 20, Ambience Healthcare 12, Moveworks 12, Turing 12, Handshake AI 11 and others. Ring 4 total 726 rows (parts 35-42).
 - Third batch of ai_ring4 (2026-12-06): 93 rows in part 43 (ids 3907-3999), mostly Nscale, Bright Machines, Anybotics, Lepton AI, Mytra. Ring 4 total 819 rows (parts 35-43).
+
+## Ring 4 email pass (2026-12-06)
+- Ring 4 (parts 35-43, 819 rows) got the same name-matched web search. 20 rows got a third_party address (seen on another page naming them, employer domain, may be stale); no verified_own_page. 30 Cresta rows got pattern_inferred_confirmed_format (first.last@cresta.ai, format seen for 3 named employees); other companies had too little evidence for any pattern, so those rows stay blank.
+- Whole repo now: 1,095 rows with an email of 3,945: verified_own_page 35, self_published 1, third_party 77, pattern_inferred 982 (NOT seen for the person, may bounce). Ranked list: 00_ranked_emails_top.csv (113 real-seen rows), then 00b..00e_ranked_pattern_inferred_1..4.csv.
