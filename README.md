@@ -33,5 +33,5 @@
 
 ## Pattern-inferred emails (added 2026-12-05, second pass)
 - 380 more rows carry an email with email_tier = pattern_inferred_confirmed_format. These were NOT seen for the person. The company's email format (for example first.last@company) was observed for other named employees of the same firm, and the address was built from it. They may bounce and are the lowest confidence. Never treat them as verified.
-- 00_ranked_emails_top.csv now lists 468 emailed rows: verified_own_page 30, self_published 1, third_party 57, then pattern_inferred (Databricks, Snowflake, Glean, Mistral, CoreWeave first, then Scale, Luma last).
+- The ranked list is split across 00_ranked_emails_top.csv (verified, self_published, third_party: 88 rows), then 00b_ranked_pattern_inferred_1.csv and 00c_ranked_pattern_inferred_2.csv (380 pattern rows, in rank order). 468 emailed rows total: verified_own_page 30, self_published 1, third_party 57, then pattern_inferred (Databricks, Snowflake, Glean, Mistral, CoreWeave first, then Scale, Luma last).
 - Raw slice files: emails_sliceA_2026-12-05.csv, emails_sliceC_2026-12-05.csv.
