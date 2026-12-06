@@ -24,3 +24,9 @@
 - Recruiters rarely print an email. Verified addresses need a reveal tool or a reply from the person.
 - Titles and employers are as shown on LinkedIn on 2026-12-01 and can be stale.
 - Hiring-team size is the ceiling on distinct frontier people. Daily reruns will mostly return the same people. Dedupe by linkedin_url.
+
+## Emails and ranking (added 2026-12-05)
+- 87 rows now carry an email; every other row stays blank with email_tier none. Nothing is pattern-guessed. An address is kept only if its local part matches the person's name AND (own profile / own site: any address; third-party page: the domain must match the current employer).
+- 00_ranked_emails_top.csv lists those 87 rows first, ranked: verified_own_page (29), then self_published (1), then third_party (57); inside a tier frontier_core first, then ai_ring2, ai_ring3, ai_adjacent, big_tech_adjacent, Bay Area first.
+- verified_own_page: printed on the person's own LinkedIn profile text. self_published: on the person's own site. third_party: seen on another page naming them (not confirmed by them, may be stale). Aggregator masked addresses and people-search pages are not used.
+- Recruiters rarely publish emails, so most rows have none.
