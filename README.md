@@ -35,3 +35,7 @@
 - 952 more rows carry an email with email_tier = pattern_inferred_confirmed_format. These were NOT seen for the person. The company's email format (for example first.last@company) was observed for other named employees of the same firm, and the address was built from it. They may bounce and are the lowest confidence. Never treat them as verified.
 - Ranked list, in order: 00_ranked_emails_top.csv (verified_own_page 35, self_published 1, third_party 57 = 93 rows), then 00b..00e_ranked_pattern_inferred_1..4.csv (952 pattern rows, strongest-evidence companies first; split only because of file size limits). 1,045 emailed rows in total, out of 3,126.
 - Raw slice files: emails_sliceA/B/C_2026-12-05.csv.
+
+## ai_ring4 tier (added 2026-12-06)
+- 488 rows in parts 35-39 (ids 3181-3668). Recruiters and HR people at robotics, AI infrastructure and chips, AI-native app, defense AI and bio AI companies: Helsing 37, Lovable 26, Graphcore 25, ServiceNow 25, Saronic 25, Suno 22, Motional 19, Skydio 18, Apptronik 18, Isomorphic Labs 18, Agility Robotics 16, 1X Technologies 15 and others. 65 are in the Bay Area.
+- Same bar as the other rings: LinkedIn profile read for name, title, current employer and headline employer. Large general employers (AMD, Arm, Micron, Adobe, ServiceNow, Workday, Rivian, Canva and similar) are kept only where the title or headline names AI or ML. Emails and phones blank (none guessed); the email passes above have not been run on these rows yet.
