@@ -30,3 +30,8 @@
 - 00_ranked_emails_top.csv lists those 87 rows first, ranked: verified_own_page (29), then self_published (1), then third_party (57); inside a tier frontier_core first, then ai_ring2, ai_ring3, ai_adjacent, big_tech_adjacent, Bay Area first.
 - verified_own_page: printed on the person's own LinkedIn profile text. self_published: on the person's own site. third_party: seen on another page naming them (not confirmed by them, may be stale). Aggregator masked addresses and people-search pages are not used.
 - Recruiters rarely publish emails, so most rows have none.
+
+## Pattern-inferred emails (added 2026-12-05, second pass)
+- 380 more rows carry an email with email_tier = pattern_inferred_confirmed_format. These were NOT seen for the person. The company's email format (for example first.last@company) was observed for other named employees of the same firm, and the address was built from it. They may bounce and are the lowest confidence. Never treat them as verified.
+- 00_ranked_emails_top.csv now lists 468 emailed rows: verified_own_page 30, self_published 1, third_party 57, then pattern_inferred (Databricks, Snowflake, Glean, Mistral, CoreWeave first, then Scale, Luma last).
+- Raw slice files: emails_sliceA_2026-12-05.csv, emails_sliceC_2026-12-05.csv.
