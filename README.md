@@ -50,3 +50,7 @@
 - 120 rows in part 44 (ids 4000-4157... see file). AI-native and AI-infra companies not covered before (Deepgram 12, Cartesia 9, Aleph Alpha 8, Qdrant 5, Photoroom 5, Liquid AI 4, Pika 4, Resemble AI 4 and others; plus a few security, payments and data-platform firms kept only where the title or headline names AI/ML). Same checks as the other rings. Candidates for Chroma, Krea, Rime, Sesame, Abacus.AI and Vultr were dropped: the matches were unrelated companies with the same name or non-AI.
 - The AI-native universe is close to exhausted: these searches yield far fewer recruiters per company than earlier rings.
 - Emails: 2 third_party addresses on these rows (LinkedIn posts naming the person); the rest blank.
+
+## ai_bigtech_aiml and ai_staffing_rpo tiers (added 2026-12-07)
+- 271 rows in parts 45-47 (ids 4215-4485): {'ai_bigtech_aiml': 215, 'ai_staffing_rpo': 56}. These are recruiters at large tech and finance employers (Google, Amazon, Microsoft, Capital One, Intuit, Airbnb, Netflix, Meta and others) and at AI-focused staffing or search firms (Harnham, Korn Ferry, Heidrick, Randstad, TEKsystems, Robert Half and others) whose profile title or headline names AI, ML, GenAI, LLM or research. They are NOT frontier-lab recruiters: each recruits across many roles, and the AI/ML mention can come from the headline rather than the job title. Rows for staffing firms are third-party recruiters, not in-house.
+- Emails: 17 third_party and 1 self_published address on these rows; the rest blank. No patterns inferred.
