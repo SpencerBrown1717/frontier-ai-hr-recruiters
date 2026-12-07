@@ -45,3 +45,8 @@
 ## Ring 4 email pass (2026-12-06)
 - Ring 4 (parts 35-43, 819 rows) got the same name-matched web search. 20 rows got a third_party address (seen on another page naming them, employer domain, may be stale); no verified_own_page. 30 Cresta rows got pattern_inferred_confirmed_format (first.last@cresta.ai, format seen for 3 named employees); other companies had too little evidence for any pattern, so those rows stay blank.
 - Whole repo now: 1,095 rows with an email of 3,945: verified_own_page 35, self_published 1, third_party 77, pattern_inferred 982 (NOT seen for the person, may bounce). Ranked list: 00_ranked_emails_top.csv (113 real-seen rows), then 00b..00e_ranked_pattern_inferred_1..4.csv.
+
+## ai_ring5 tier (added 2026-12-07)
+- 120 rows in part 44 (ids 4000-4157... see file). AI-native and AI-infra companies not covered before (Deepgram 12, Cartesia 9, Aleph Alpha 8, Qdrant 5, Photoroom 5, Liquid AI 4, Pika 4, Resemble AI 4 and others; plus a few security, payments and data-platform firms kept only where the title or headline names AI/ML). Same checks as the other rings. Candidates for Chroma, Krea, Rime, Sesame, Abacus.AI and Vultr were dropped: the matches were unrelated companies with the same name or non-AI.
+- The AI-native universe is close to exhausted: these searches yield far fewer recruiters per company than earlier rings.
+- Emails: 2 third_party addresses on these rows (LinkedIn posts naming the person); the rest blank.
