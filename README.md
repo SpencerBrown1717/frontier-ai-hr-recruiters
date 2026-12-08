@@ -35,7 +35,7 @@
 
 ## Pattern-inferred emails (added 2026-12-05, second pass)
 - 952 more rows carry an email with email_tier = pattern_inferred_confirmed_format. These were NOT seen for the person. The company's email format (for example first.last@company) was observed for other named employees of the same firm, and the address was built from it. They may bounce and are the lowest confidence. Never treat them as verified.
-- Ranked list, in order: 00_ranked_emails_top.csv (verified_own_page 35, self_published 2, third_party 96 = 133 rows), then 00b..00e_ranked_pattern_inferred_1..4.csv (982 pattern rows, strongest-evidence companies first; split only because of file size limits). 1,115 emailed rows in total, out of 4,963. The 627 rows added 2026-12-08 carry no emails yet (email search pass pending).
+- Ranked list, in order: 00_ranked_emails_top.csv (verified_own_page 35, self_published 8, third_party 174 = 217 rows), then 00b..00e_ranked_pattern_inferred_1..4.csv (982 pattern rows, strongest-evidence companies first; split only because of file size limits). 1,199 emailed rows in total, out of 4,963. 2026-12-08 email pass on the 627 new rows: 84 carry an address (78 third_party, 6 self_published); the rest stay blank.
 - Raw slice files: emails_sliceA/B/C_2026-12-05.csv.
 
 ## ai_ring4 tier (added 2026-12-06)
