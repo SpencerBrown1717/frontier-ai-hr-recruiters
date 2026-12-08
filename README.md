@@ -2,6 +2,8 @@
 
 3126 people whose LinkedIn profile lists a current HR, people or recruiting role at a frontier foundation-model lab (1 row, id 268, moved to Google and kept as left_frontier). Built 2026-12-01, delta updates 2026-12-02, 12-03 and 12-04 (part10). Files: hr_recruiters_part01..10.csv (100 rows each, part09 60, part10 17). Three duplicate profiles of the same people were merged out on 2026-12-02 (ids 865, 867, 871 are unused).
 
+2026-12-08: repo total 4,963 rows (parts 01-54). Tier counts: frontier_core 712, ai_ring2 677, ai_ring3 964, ai_ring4 819, ai_ring5 120, ai_adjacent 633, big_tech_adjacent 139, ai_bigtech_aiml 656, ai_staffing_rpo 242, left_frontier 1.
+
 ## ai_adjacent tier (added 2026-12-04)
 - 633 rows in parts 11-17 (ids 881-1539, gaps where 26 rows were removed after a second headline check). Recruiters and HR people at AI companies outside the strict frontier-lab set. frontier_tier = ai_adjacent. Companies: NVIDIA 202, Databricks 113, Scale AI 61, Microsoft AI 57, ElevenLabs 43, Amazon AGI 35, Perplexity 26, Luma AI 17, Groq 12, Cerebras 10, Cursor (Anysphere) 10, Runway 10, Together AI 10, Sakana AI 7, Black Forest Labs 6, Inflection AI 6, Reka AI 4, Hugging Face 3, AI21 Labs 1. Bay Area: 203.
 - Microsoft and Amazon rows are kept only where the title or headline names AI, AGI, Copilot, MAI, Nova or Alexa. Adept was dropped (the search hits were an unrelated staffing firm). Contractor profiles dropped.
@@ -33,7 +35,7 @@
 
 ## Pattern-inferred emails (added 2026-12-05, second pass)
 - 952 more rows carry an email with email_tier = pattern_inferred_confirmed_format. These were NOT seen for the person. The company's email format (for example first.last@company) was observed for other named employees of the same firm, and the address was built from it. They may bounce and are the lowest confidence. Never treat them as verified.
-- Ranked list, in order: 00_ranked_emails_top.csv (verified_own_page 35, self_published 1, third_party 57 = 93 rows), then 00b..00e_ranked_pattern_inferred_1..4.csv (952 pattern rows, strongest-evidence companies first; split only because of file size limits). 1,045 emailed rows in total, out of 3,126.
+- Ranked list, in order: 00_ranked_emails_top.csv (verified_own_page 35, self_published 2, third_party 96 = 133 rows), then 00b..00e_ranked_pattern_inferred_1..4.csv (982 pattern rows, strongest-evidence companies first; split only because of file size limits). 1,115 emailed rows in total, out of 4,963. The 627 rows added 2026-12-08 carry no emails yet (email search pass pending).
 - Raw slice files: emails_sliceA/B/C_2026-12-05.csv.
 
 ## ai_ring4 tier (added 2026-12-06)
@@ -52,5 +54,5 @@
 - Emails: 2 third_party addresses on these rows (LinkedIn posts naming the person); the rest blank.
 
 ## ai_bigtech_aiml and ai_staffing_rpo tiers (added 2026-12-07)
-- 271 rows in parts 45-47 (ids 4215-4485): {'ai_bigtech_aiml': 215, 'ai_staffing_rpo': 56}. These are recruiters at large tech and finance employers (Google, Amazon, Microsoft, Capital One, Intuit, Airbnb, Netflix, Meta and others) and at AI-focused staffing or search firms (Harnham, Korn Ferry, Heidrick, Randstad, TEKsystems, Robert Half and others) whose profile title or headline names AI, ML, GenAI, LLM or research. They are NOT frontier-lab recruiters: each recruits across many roles, and the AI/ML mention can come from the headline rather than the job title. Rows for staffing firms are third-party recruiters, not in-house.
+- 271 rows in parts 45-47 (ids 4215-4485) plus 627 rows in parts 48-54 (ids 4486-5112, added 2026-12-08): totals {ai_bigtech_aiml: 656, ai_staffing_rpo: 242}. These are recruiters at large tech and finance employers (Google, Amazon, Microsoft, Capital One, Intuit, Airbnb, Netflix, Meta and others), tech-services and consulting firms (Accenture, Deloitte, EPAM and others), and AI-focused staffing or search firms (Harnham, Korn Ferry, Heidrick, Randstad, TEKsystems, Robert Half, Tenth Revolution, Russell Reynolds and others) whose profile title or headline names AI, ML, GenAI, LLM or research. They are NOT frontier-lab recruiters: each recruits across many roles, and the AI/ML mention can come from the headline rather than the job title. Rows for staffing firms are third-party recruiters, not in-house.
 - Emails: 17 third_party and 1 self_published address on these rows; the rest blank. No patterns inferred.
